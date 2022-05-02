@@ -22,5 +22,7 @@
 병합 목적의 브렌치
 ## hotfix
 수정 목적의 브렌치
+insights -> network 병합 기록 확인가능
+
 # 문서링크
 [원 저작자의 Repository](https://github.com/danielfatalin/Easygames)
