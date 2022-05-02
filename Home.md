@@ -24,7 +24,7 @@
 수정 목적의 브렌치
 ### insights -> network 병합 기록 확인가능
 check hotfix branch 부터 Upgrade end score 까진 ff merge
-
+simple fix 부분은 --no-ff merge로 진행해보았음
 
 # 문서링크
 [원 저작자의 Repository](https://github.com/danielfatalin/Easygames)
