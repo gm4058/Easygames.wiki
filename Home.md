@@ -1,4 +1,4 @@
-#GuessingGame의 numbering
+# GuessingGame의 numberguessing.py의 wiki
 # 소스 코드
 1부터 사용자가 설정한 숫자 사이의 랜덤 숫자를 맞추는 게임
 ## 주요 정의된 변수
